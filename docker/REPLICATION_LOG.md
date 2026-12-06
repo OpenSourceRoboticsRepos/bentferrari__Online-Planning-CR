@@ -130,7 +130,8 @@ What the numbers mean:
 
 ## How to reproduce
 ```
-cd /data/ecervera/OSRR/IROS/2025/repos/bentferrari__Online-Planning-CR
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/bentferrari__Online-Planning-CR.git
+cd bentferrari__Online-Planning-CR
 docker build --progress=plain -t osrr/bentferrari__online-planning-cr:demo .
 docker run --rm --cpus=3 --name osrr_onlineplancr -v $PWD/out:/out osrr/bentferrari__online-planning-cr:demo
 # options: -e DEMO_GA_POP=50 -e DEMO_GA_GENS=60 -e DEMO_SEED=1
